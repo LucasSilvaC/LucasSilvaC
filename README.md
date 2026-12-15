@@ -1,9 +1,8 @@
 <div align="center">
   <p><samp>FULL-STACK · APPLIED AI · CAMPINAS, BRAZIL</samp></p>
   <h1>Hi, I'm Lucas 👋</h1>
-  <p><strong>Software Engineer at Bosch</strong><br>Somewhere between interfaces, AI agents, and an episode of Jujutsu Kaisen.</p>
+  <p><strong>Software Engineer at Bosch</strong><br>Somewhere between interfaces, AI agents, RAG, LLM.</p>
   <br>
-  <img src="https://gifdb.com/images/high/blue-lock-king-barou-transformation-q1h7kx1vsdryc19h.webp" width="650" alt="King Barou gif">
   <br><br>
   <p><em>From idea to product. From the interface to the intelligence behind it.</em></p>
   <p>
